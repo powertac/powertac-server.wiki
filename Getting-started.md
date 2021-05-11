@@ -7,7 +7,7 @@ If you do not need source, you can operate the server from a [binary release or 
 ## Prerequisites
 
 * Required software
-   * JDK 1.11 or higher
+   * JDK 1.11
    * Maven 2 (maven 3.6.3 or higher)
    * git (2.17.0 or later)
 * Optional software
