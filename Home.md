@@ -8,7 +8,7 @@ Here we discuss and communicate design and implementation details of the server 
 ## Resources
 * **Specification**: [2020 Power TAC game specification](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3564107).
 * **Issues**: We use the [powertac-server issue-tracker](../issues) for tracking issues across all elements of the project. All other modules should have their issue-trackers disabled; if some do not, it's a mistake.
-* **Discussions**: Please subscribe to the developers mailing list at [[http://power-tac-developers.975333.n3.nabble.com/]].
+* **Discussions**: Please join the developers forum at [[https://groups.google.com/g/power-tac-support]].
 * **Papers**: Can be found at [[http://www.powertac.org]].
 * **Data**: Ryan and Erik have written up info on accessing public [[weather data|Weather-Data-Instructions]] and [[wholesale price data|Energy-Price-Data-Instructions]].
 * **Javadoc**: We generate documentation using the Travis CI service on github. Both the sample broker and the server link to the [powertac-core module](https://github.com/powertac/powertac-core).
