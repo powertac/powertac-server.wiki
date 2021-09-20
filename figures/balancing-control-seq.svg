@@ -403,7 +403,7 @@
      inkscape:pageshadow="2"
      inkscape:zoom="1.32"
      inkscape:cx="457.19697"
-     inkscape:cy="343.56061"
+     inkscape:cy="222.34848"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -952,18 +952,5 @@
          x="666.44629"
          y="449.50317"
          style="font-size:11px;line-height:1.25">setRegulationCapacity()</tspan></text>
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#b9b9b9;stroke-width:0.9375px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m -42.141495,43.527259 c 869.564205,0 869.387735,0 869.387735,0"
-       id="path1519" />
-    <rect
-       style="fill:#fdf9ed;stroke:#b9b9b9;stroke-width:1.10343;stroke-opacity:1"
-       id="rect1659"
-       width="21.462202"
-       height="33.567062"
-       x="550.3714"
-       y="-38.404583"
-       rx="0"
-       ry="6.1296844" />
   </g>
 </svg>
