@@ -38,7 +38,7 @@ Once you have a source setup and have been using it, you may want to periodicall
 ## Building the server
 If you have "Build Automatically" set in STS, the server will already be built at this point, and can be run inside STS. If your IDE is not set up to build automatically, try `right-button->Run as->Maven build`.
 
-If you want to be able to run the server outside STS, through the command-line for example, you can either use the currently-deployed version of the current snapshot, or you can do a local install. You do that with `mvn clean install` in both powertac-core and powertac-server.
+If you want to be able to run the server outside STS, through the command-line for example, you can either use the currently-deployed version of the current snapshot, or you can do a local install. You do that with `mvn clean install` in both powertac-core and powertac-server, although it should not be necessary to do a local install of powertac-core if your changes are limited to powertac-server.
 
 ## Running the server
 The server runs the Power TAC simulation in two modes:
