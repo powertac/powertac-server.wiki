@@ -11,7 +11,7 @@ If you do not need source, you can operate the server from a [binary release or 
    * Maven 2 (maven 3.6.3 or higher)
    * git (2.17.0 or later)
 * Optional software
-   * A decent IDE, preferably one that knows how to work with Spring, AspectJ, and Maven. Most of us use the latest version of [Eclipse]{https://www.eclipse.org/}.
+   * A decent IDE, preferably one that knows how to work with Spring, AspectJ, and Maven. Most of us use the latest version of [Eclipse](https://www.eclipse.org/).
 
 ## Recommended reading material
 
