@@ -32,9 +32,9 @@ In IntelliJ Idea, go to Settings > Copyright > Copyright Profiles and create a n
 In Eclipse (or STS), simply load powerac-server/powertac-style.xml.
 
 ### Version Control
-If you do not have access credentials to the project repos, you will have to fork the module(s) you want to work on, make and test your changes, and then issue a pull request to have your changes incorporated in the project repo. Otherwise, after cloning the git repository, it's a good idea to start a new local branch before you start working. When you're done with your work you may pull the latest changes from the server into your master branch, then merge your working branch with the master branch and finally commit and push the master branch.
+If you do not have access credentials to the project repos, you will have to fork the module(s) you want to work on, make and test your changes, and then issue one or more pull requests to have your changes incorporated in the project repo. Otherwise, after cloning the git repository, it's a good idea to start a new local branch before you start working. When you're done with your work you will need to merge in the latest changes from the server master branch, and test. For long-running updates, or if you are working with colleagues on a feature branch, you may need to push your local branch to the server multiple times before merging it into the master branch. When you are ready to update the master branch, pull the latest version of the master branch, merge in your working branch, test again, and finally commit and push the master branch.
 
-For larger changes or inexperienced/new developers or if you just want another set of eyes to look at your work, it's a very good idea to submit changes through pull requests instead of committing directly to the master branch.
+For larger changes or inexperienced/new developers, or if you just want another set of eyes to look at your work, it's a very good idea to submit changes through pull requests instead of committing directly to the master branch. That will ensure that someone else sees your work before it becomes part of the current snapshot version.
 
 ### Coding Guidelines
 
