@@ -95,7 +95,7 @@ For all but the most trivial issues, the fix should be confirmed by a second per
 Thoughtful design and careful implementation is the first line of defense against defects. Next is attention to compiler errors and warnings. Careful unit and integration testing is also a strong defense against nasty surprises at the system level.
 
 ## Committing Code
-* Get familiar with [[Git|http://gitref.org/inspect/]] and [[GitHub|http://help.github.com/]].
+* Get familiar with [[Git|https://git-scm.com/doc]] and [[GitHub|http://help.github.com/]].
 * All substantial work, especially work that involves multiple modules, should be done on a branch or fork (forks are generally easier), and preferably merged by someone else, for two reasons: (1) it allows you to commit partially-completed work and share development with a colleague before the work is complete, and (2) it forces someone else to look at your code and run your tests before it becomes generally available.
 * When new work or bugfixes are ready for general consumption, issue a pull request on the fork, and one of the "owner group" will do the inspection, merge, and testing, and commit your changes to the master branch (the development trunk).
 * In order to commit code, you should be a collaborator on the repository you are working on. You can always commit code to your own fork. In order to become a collaborator on one of the shared archives, ask for collaboration rights.
