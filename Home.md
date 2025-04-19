@@ -39,5 +39,8 @@ What is a tournament, what is an experiment, what's needed to run them, and how 
 ## [[Roles and Tasks]]
 Who is working on what?
 
+## [[Release Notes}}
+What is in, and not in, each release since 1.9
+
 ## [[History]]
 Older content, mostly obsolete
