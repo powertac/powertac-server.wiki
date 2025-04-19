@@ -9,6 +9,7 @@ Here are the major changes -
 
 ### [Issue 1160](https://github.com/powertac/powertac-server/issues/1160) - Updated infrastructure
 * This release is built for Java 21, while the most recent release was built with Java 11 which has been out of support for a few years.
+* We use a more recent version of the Spring framework.
 * Uses the native Java Time infrastructure rather than the older Joda Time library.
 
 ### [Issue 1155](https://github.com/powertac/powertac-server/issues/1155) - Visualizer no longer supported
